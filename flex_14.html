@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        .wrap {
+            display: flex;
+            height: 100vh
+        }
+
+        .left,
+        .right {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center
+        }
+
+        .left {
+            background: #ddd;
+            animation: fade 1s
+        }
+
+        .right {
+            background: #bbb
+        }
+
+        @keyframes fade {
+            from {
+                opacity: 0
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <div class="left">Left</div>
+        <div class="right">Right</div>
+    </div>
+</body>
+
+</html>

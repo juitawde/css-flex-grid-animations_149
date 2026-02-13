@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    font-family:Arial;
+}
+
+.wrap{
+    display:flex;
+    gap:20px;
+}
+
+/* cards */
+.card{
+    padding:25px;
+    background:#eee;
+    text-align:center;
+    width:150px;
+}
+
+.basic{
+    background:#e593d6;
+}
+
+.premium{
+    background:#c98fed;
+}
+
+/* highlight middle card */
+.middle{
+    color:white;
+    transform:scale(1.1);
+    animation:grad 3s infinite alternate;
+}
+
+/* gradient animation */
+@keyframes grad{
+    from{background:linear-gradient(45deg,blue,purple);}
+    to{background:linear-gradient(45deg,rgb(0, 73, 89),rgb(91, 172, 230));}
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrap">
+    <div class="card basic">Basic<br>₹499</div>
+    <div class="card middle">Pro<br>₹999</div>
+    <div class="card premium">Premium<br>₹1999</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* PAGE LAYOUT */
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+
+main{
+    flex:1;
+    padding:40px;
+}
+
+/* FOOTER */
+footer{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    background:#111;
+    color:white;
+    padding:25px;
+    text-align:center;
+}
+
+/* hover effect */
+footer div:hover{
+    color:yellow;
+    cursor:pointer;
+}
+
+@media(max-width:600px){
+    footer{
+        grid-template-columns:1fr;
+        gap:10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main>
+    <h1>Page Content</h1>
+</main>
+
+<footer>
+    <div>About</div>
+    <div>Services</div>
+    <div>Help</div>
+    <div>Contact</div>
+</footer>
+
+</body>
+</html>

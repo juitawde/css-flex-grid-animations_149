@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            transition: 3s;
+            background: #f0f0ff
+        }
+
+        .wrap {
+            display: flex;
+            gap: 20px;
+            padding: 50px
+        }
+
+        .card {
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            animation: float 3s infinite alternate;
+        }
+
+        @keyframes float {
+            to {
+                transform: translateY(-20px)
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <div class="card">Great!</div>
+        <div class="card">Awesome!</div>
+    </div>
+</body>
+
+</html>

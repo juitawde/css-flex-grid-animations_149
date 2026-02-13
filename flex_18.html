@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* PAGE GRID */
+body{
+    display:grid;
+    grid-template-columns:200px 1fr;
+    min-height:100vh;
+    background:#f5f5f5;
+}
+
+/* SIDEBAR */
+.sidebar{
+    background:white;
+    padding:25px;
+    border-right:1px solid #ddd;
+}
+
+.sidebar h2{
+    margin-bottom:15px;
+}
+
+.sidebar p{
+    margin:10px 0;
+    color:#555;
+    cursor:pointer;
+}
+
+.sidebar p:hover{
+    color:#ff6b00;
+}
+
+/* PRODUCT AREA */
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:30px;
+    padding:40px;
+}
+
+/* PRODUCT CARD */
+.card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+    height: 380px;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+/* IMAGE */
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+/* CONTENT */
+.info{
+    padding:18px;
+    text-align:center;
+}
+
+.price{
+    color:#27ae60;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+/* BUTTON */
+button{
+    padding:10px 18px;
+    border:none;
+    background:#ff6b00;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#2e68ee;
+}
+</style>
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+    <h2>Categories</h2>
+    <p>Shoes</p>
+    <p>Clothing</p>
+    <p>Accessories</p>
+</div>
+
+<!-- PRODUCTS -->
+<div class="products">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff" alt="">
+        <div class="info">
+            <h3>Running Shoes</h3>
+            <p class="price">₹2,499</p>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab" alt="">
+        <div class="info">
+            <h3>Casual T-Shirt</h3>
+            <p class="price">₹899</p>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083" alt="">
+        <div class="info">
+            <h3>Smart Watch</h3>
+            <p class="price">₹4,999</p>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

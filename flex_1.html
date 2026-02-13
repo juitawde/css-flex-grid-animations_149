@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #f3f3f3
+        }
+
+        .card {
+            width: 250px;
+            padding: 20px;
+            text-align: center;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, .1);
+            animation: fade .8s ease forwards;
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px)
+        }
+
+        .icons {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 10px
+        }
+
+        .icons span {
+            background: #eee;
+            padding: 8px;
+            border-radius: 50%
+        }
+
+        @keyframes fade {
+            from {
+                opacity: 0
+            }
+
+            to {
+                opacity: 1
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <h2>John Doe</h2>
+        <p>Web Developer</p>
+        <div class="icons"><span>F</span><span>I</span><span>T</span></div>
+    </div>
+</body>
+
+</html>

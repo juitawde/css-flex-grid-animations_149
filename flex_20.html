@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        .container {
+            display: grid;
+            place-items: center;
+            height: 100vh;
+            position: relative;
+        }
+
+        .box {
+            width: 150px;
+            height: 150px;
+            background: red;
+            position: absolute;
+            animation: move 4s infinite alternate, rotate 4s infinite, fade 4s infinite;
+        }
+
+        @keyframes move {
+            to {
+                transform: translateX(200px)
+            }
+        }
+
+        @keyframes rotate {
+            to {
+                rotate: 180deg
+            }
+        }
+
+        @keyframes fade {
+            50% {
+                opacity: .3
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box"></div>
+    </div>
+</body>
+
+</html>

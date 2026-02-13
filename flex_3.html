@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:10px;
+  padding:20px;
+}
+
+.item{
+  background:#ddd;
+  height:120px;
+  overflow:hidden;      /* important */
+  transition:.3s;
+}
+
+.item img{
+  width:100%;
+  height:100%;
+  object-fit:cover;     /* makes image fit nicely */
+  display:block;
+}
+
+.item:hover{
+  transform:scale(1.1);
+}
+</style>
+</head>
+<body>
+<div class="grid">
+<div class="item"><img src="https://images.unsplash.com/photo-1758221233208-1ff3f8da94a7?q=80&w=1625&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="img"></div>
+<div class="item"><img src="https://plus.unsplash.com/premium_photo-1670537994805-815a97fb5bae?q=80&w=1674&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="img"></div>
+<div class="item"><img src="https://images.unsplash.com/photo-1635807683698-040c8f124aa6?q=80&w=1480&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="img"></div>
+<div class="item"><img src="https://plus.unsplash.com/premium_photo-1731601050008-268d29b9867d?q=80&w=1674&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="img"></div>
+<div class="item"><img src="https://images.unsplash.com/photo-1599556147836-e6005bd47727?q=80&w=1674&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="img"></div>
+<div class="item"><img src="https://plus.unsplash.com/premium_photo-1671478394583-3d91fd9c7ca5?q=80&w=1480&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="img"></div>
+<div class="item"><img src="https://images.unsplash.com/photo-1734301943657-30b3aad76f4f?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="img"></div>
+<div class="item"><img src="https://images.unsplash.com/photo-1625126334963-67846ed79c20?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="img"></div>
+<div class="item"><img src="https://images.unsplash.com/photo-1613207012467-58f20a42a6a1?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="img"></div>
+</div>
+</body>
+</html>

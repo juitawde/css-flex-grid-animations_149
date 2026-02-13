@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        .section {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(270deg, #ff7, rgb(209, 111, 209), #0ff);
+            background-size: 600% 600%;
+            animation: bg 5s infinite;
+        }
+
+        h1 {
+            animation: fade 2s
+        }
+
+        @keyframes bg {
+            to {
+                background-position: 100%
+            }
+        }
+
+        @keyframes fade {
+            from {
+                opacity: 0
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="section">
+        <h1>Hello, this is a moving gradient background!</h1>
+    </div>
+</body>
+
+</html>

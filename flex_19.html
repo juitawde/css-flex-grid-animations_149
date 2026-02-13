@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        .wrap {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            padding: 40px
+        }
+
+        .bar {
+            background: #ddd;
+            height: 20px
+        }
+
+        .fill {
+            height: 100%;
+            width: 0;
+            background: green;
+            animation: load 5s forwards infinite;
+        }
+
+        @keyframes load {
+            to {
+                width: 100%
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <div class="bar">
+            <div class="fill"></div>
+        </div>
+    </div>
+</body>
+
+</html>

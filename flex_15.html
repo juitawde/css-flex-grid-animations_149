@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh
+        }
+
+        .card {
+            width: 200px;
+            height: 200px;
+            perspective: 1000px
+        }
+
+        .inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transform-style: preserve-3d;
+            transition: 1s;
+        }
+
+        .card:hover .inner {
+            transform: rotateY(180deg)
+        }
+
+        .front,
+        .back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center
+        }
+
+        .front {
+            background: #dc9f45
+        }
+
+        .back {
+            background: #96d039;
+            transform: rotateY(180deg)
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <div class="inner">
+            <div class="front">Front</div>
+            <div class="back">Back</div>
+        </div>
+    </div>
+</body>
+
+</html>
